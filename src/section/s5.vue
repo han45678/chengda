@@ -78,12 +78,12 @@ const isMobile = computed(() => globals.$isMobile());
         <div class="caption font-['Noto_Sans_TC',serif]"><span class="bar"></span>花園夜市</div>
       </div>
     </div>
-
+<!-- 
     <img
       class="leaf leaf1"
       src="./s5/leaf1.png"
       alt="leaf"
-    />
+    /> -->
   </article>
 </template>
 

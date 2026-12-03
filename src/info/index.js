@@ -40,7 +40,8 @@ export default {
         title: "需求房型",
         hold: "請選擇房型",
         option: ["兩房", "三房"],
-        bypass:false,　
+        type: "select",
+        required: false,
       },
 
         /*
@@ -48,7 +49,8 @@ export default {
         title: "購屋預算",
         hold: "請選擇區間",
         option: ["1000萬-1500萬", "1501萬-2000萬", "2001萬以上"],
-        bypass:false, //必填開啟使用1000萬-1500萬、1501萬-2000萬、2001萬以上
+        type: "select",
+        required: false, //必填開啟使用1000萬-1500萬、1501萬-2000萬、2001萬以上
       },
       use_type: {
         title: "使用用途",
@@ -58,6 +60,25 @@ export default {
     */
 },
 
+    // 控制表單欄位（新系統格式）
+    //性別
+    formConfig: {
+        gender: {
+            enabled: true, // 模板上有性別欄位
+            required: false
+        }
+    },
+    //縣市地區
+    locationConfig: {
+        city: {
+            enabled: true,
+            required: false
+        },
+        area: {
+            enabled: true,
+            required: false
+        }
+    },
     navList: [
         {
             name: "成大首排",

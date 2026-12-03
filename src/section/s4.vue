@@ -18,14 +18,14 @@ const isMobile = computed(() => globals.$isMobile());
     <div class="header-group">
       <div class="main-titles" data-aos="fade-up" data-aos-delay="0">
         <img class="title" src="./s4/title.svg" alt="title" />
-        <h3 class="font-['Noto_Sans_TC',serif]">台南車站+捷運綠線+北外環</h3>
+        <h3 class="font-['Noto_Sans_TC',serif]">台南車站+北外環</h3>
       </div>
       <div class="desc-text" data-aos="fade-up" data-aos-delay="0">
         <p class="font-['Noto_Sans_TC',serif]" v-if="isMobile">
-          位居台南市中心的核心，步行就到台南車站<br />四站就到南科，下樓就到捷運綠線G10預定站<br />約7分鐘直上北外環道，約15分接軌國道1號
+          位居台南市中心的核心，步行就到台南車站<br />四站就到南科，約7分鐘直上北外環道，<br />約15分接軌國道1號
         </p>
         <p class="font-['Noto_Sans_TC',serif]" v-else>
-          位居台南市中心的核心，步行就到台南車站，四站就到南科，下樓就到捷運綠線G10預定站，約7分鐘直上北外環道，約15分接軌國道1號。
+          位居台南市中心的核心，步行就到台南車站，四站就到南科，約7分鐘直上北外環道，約15分接軌國道1號。
         </p>
       </div>
     </div>

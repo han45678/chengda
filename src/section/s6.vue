@@ -131,8 +131,8 @@ const isMobile = computed(() => globals.$isMobile())
 
 
     </div>
-
-    <img class="leaf leaf2" src="./s6/leaf2.png" alt="leaf" />
+<!--
+    <img class="leaf leaf2" src="./s6/leaf2.png" alt="leaf" />  -->
   </article>
 </template>
 
