@@ -1,40 +1,29 @@
-<!-- ⚠️ 請填寫：原本 head.php 是從資料庫抓 SEO，這裡要手動填入 title / description / keywords / 網址 -->
 <!--
-src: '',
-title: '',
-description: '',
-keyword: '',
-image: '',
+src: 'https://chengda.debang.tw/',
+title: '成大之森│人生 必須要擁有一座成大│官網',
+description: '成大之森：正面25萬坪成大校園無限棟距，台南城中樞紐計畫，22-34坪成大首席，台南地王，預約專線：06-2370888',
+keyword: '台南買房,台南3房,台南購屋,成大租屋,台南房價',
 -->
 
 <!-- 基本 SEO 設定 -->
-<title></title>
-<meta name="description" content="">
-<meta name="keywords" content="">
-<link rel="canonical" href="">
+<title>成大之森│人生 必須要擁有一座成大│官網</title>
+<meta name="description" content="成大之森：正面25萬坪成大校園無限棟距，台南城中樞紐計畫，22-34坪成大首席，台南地王，預約專線：06-2370888">
+<meta name="keywords" content="台南買房,台南3房,台南購屋,成大租屋,台南房價">
+<link rel="canonical" href="https://chengda.debang.tw/">
 
 <!-- Open Graph (社群分享 / LINE / Facebook) -->
 <meta property="og:locale" content="zh_TW">
 <meta property="og:type" content="website">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
-<meta property="og:site_name" content="">
-<meta property="og:url" content="">
-
-<!-- 社群分享圖片 (LINE / FB 預覽圖)：public 放 og.png (1200x630) 後再打開
-<meta property="og:image" content="">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="">
--->
+<meta property="og:title" content="成大之森│人生 必須要擁有一座成大│官網">
+<meta property="og:description" content="成大之森：正面25萬坪成大校園無限棟距，台南城中樞紐計畫，22-34坪成大首席，台南地王，預約專線：06-2370888">
+<meta property="og:site_name" content="成大之森│人生 必須要擁有一座成大│官網">
+<meta property="og:url" content="https://chengda.debang.tw/">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
-<!-- <meta name="twitter:image" content=""> -->
+<meta name="twitter:title" content="成大之森│人生 必須要擁有一座成大│官網">
+<meta name="twitter:description" content="成大之森：正面25萬坪成大校園無限棟距，台南城中樞紐計畫，22-34坪成大首席，台南地王，預約專線：06-2370888">
 
 <!-- 結構化資料 / Schema.org -->
-<meta itemprop="name" content="">
-<meta itemprop="description" content="">
-<!-- <meta itemprop="image" content=""> -->
+<meta itemprop="name" content="成大之森│人生 必須要擁有一座成大│官網">
+<meta itemprop="description" content="成大之森：正面25萬坪成大校園無限棟距，台南城中樞紐計畫，22-34坪成大首席，台南地王，預約專線：06-2370888">
